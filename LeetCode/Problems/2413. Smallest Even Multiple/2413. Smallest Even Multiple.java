@@ -1,8 +1,1 @@
-1class Solution {
-2    public int smallestEvenMultiple(int n) {
-3    if(n%2 == 0){
-4        return n;
-5    }
-6    return n*2;
-7    }
-8}
+    if(n%2 == 0){        return n;    }    return n*2;    }}// n even ah irundha adhuve answer is n, odd ah irundha 2 ala multiply panna n*2 adhu even multiple aagidum.// Using Bitwise Operator :// class Solution {//     public int smallestEvenMultiple(int n) {//         return (n & 1) == 0 ? n : n << 1;//     }// }    public int smallestEvenMultiple(int n) {
