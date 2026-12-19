@@ -1,0 +1,1 @@
+//         int left = 0;//         // Move 0s to front//         for (int i = 0; i < nums.length; i++) {//             if (nums[i] == 0) {//                 int temp = nums[i];//                 nums[i] = nums[left];//                 nums[left] = temp;//                 left++;//             }//         }//         int right = nums.length - 1;
